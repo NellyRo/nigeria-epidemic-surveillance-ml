@@ -9,6 +9,8 @@ A reproducible, CPU-only surveillance pipeline for Nigeria built on open public-
 
 Every number and chart below comes from a real end-to-end run, reproduced in a clean Docker build.
 
+> **Read this first: data limits.** The weekly cholera data are **national totals only** (no state-level detail) and cover **2012–2017**. **2013 is under-reported** (16% of WHO's annual total), and the 2016–2017 test period contains **only 3 outbreaks**, so a single outbreak can move a detection metric by 33 points. Treat the results as **directional**: they show how the methods behave on real Nigerian data, not how a deployed national system would perform. Details: [Data](#1-data-and-why-the-weekly-series-comes-from-hdx) and [Limitations](#7-limitations).
+
 ---
 
 ## 1. Data, and why the weekly series comes from HDX
