@@ -1,0 +1,241 @@
+{
+  "weekly": {
+    "countries": [
+      "BEN",
+      "BFA",
+      "CAF",
+      "CIV",
+      "CMR",
+      "COD",
+      "COG",
+      "GHA",
+      "GIN",
+      "GNB",
+      "LBR",
+      "MLI",
+      "NER",
+      "NGA",
+      "SEN",
+      "SLE",
+      "TCD",
+      "TOG"
+    ],
+    "weeks_nigeria": 313,
+    "missing_weeks_nigeria": 0,
+    "missing_week_share_by_country": {
+      "BEN": 0.0,
+      "BFA": 0.003,
+      "CAF": 0.0,
+      "CIV": 0.0,
+      "CMR": 0.0,
+      "COD": 0.0,
+      "COG": 0.0,
+      "GHA": 0.0,
+      "GIN": 0.0,
+      "GNB": 0.0,
+      "LBR": 0.032,
+      "MLI": 0.0,
+      "NER": 0.0,
+      "NGA": 0.0,
+      "SEN": 0.0,
+      "SLE": 0.013,
+      "TCD": 0.0,
+      "TOG": 0.016
+    },
+    "nigeria_annual_completeness_vs_who": {
+      "2012": {
+        "weekly_platform_sum": 597.0,
+        "who_gho_annual": 597.0,
+        "ratio": 1.0
+      },
+      "2013": {
+        "weekly_platform_sum": 1084.0,
+        "who_gho_annual": 6600.0,
+        "ratio": 0.164
+      },
+      "2014": {
+        "weekly_platform_sum": 35996.0,
+        "who_gho_annual": 35996.0,
+        "ratio": 1.0
+      },
+      "2015": {
+        "weekly_platform_sum": 5298.0,
+        "who_gho_annual": 5290.0,
+        "ratio": 1.002
+      },
+      "2016": {
+        "weekly_platform_sum": 768.0,
+        "who_gho_annual": 768.0,
+        "ratio": 1.0
+      },
+      "2017": {
+        "weekly_platform_sum": 9013.0,
+        "who_gho_annual": null,
+        "ratio": null
+      }
+    },
+    "train_weeks": 209,
+    "test_weeks": 104,
+    "surge_threshold_cases": 63.0,
+    "train_median_weekly_cases": 21.0,
+    "reference_events": [
+      {
+        "event_id": 1,
+        "start": "2013-10-07",
+        "end": "2013-10-28",
+        "weeks": 4,
+        "cases": 666.0,
+        "peak_weekly": 459.0,
+        "split": "train"
+      },
+      {
+        "event_id": 2,
+        "start": "2013-12-16",
+        "end": "2014-11-10",
+        "weeks": 48,
+        "cases": 35993.0,
+        "peak_weekly": 1892.0,
+        "split": "train"
+      },
+      {
+        "event_id": 3,
+        "start": "2015-01-05",
+        "end": "2015-02-02",
+        "weeks": 5,
+        "cases": 798.0,
+        "peak_weekly": 295.0,
+        "split": "train"
+      },
+      {
+        "event_id": 4,
+        "start": "2015-06-22",
+        "end": "2015-10-12",
+        "weeks": 17,
+        "cases": 2887.0,
+        "peak_weekly": 482.0,
+        "split": "train"
+      },
+      {
+        "event_id": 5,
+        "start": "2017-05-01",
+        "end": "2017-07-17",
+        "weeks": 12,
+        "cases": 1644.0,
+        "peak_weekly": 290.0,
+        "split": "test"
+      },
+      {
+        "event_id": 6,
+        "start": "2017-08-07",
+        "end": "2017-10-23",
+        "weeks": 12,
+        "cases": 5787.0,
+        "peak_weekly": 1612.0,
+        "split": "test"
+      },
+      {
+        "event_id": 7,
+        "start": "2017-12-04",
+        "end": "2017-12-25",
+        "weeks": 4,
+        "cases": 1333.0,
+        "peak_weekly": 465.0,
+        "split": "test"
+      }
+    ]
+  },
+  "annual": {
+    "indicators": [
+      "CHOLERA_0000000001",
+      "CHOLERA_0000000002",
+      "CHOLERA_0000000003",
+      "MALARIA_CONF_CASES",
+      "MALARIA_EST_CASES",
+      "MALARIA_EST_DEATHS",
+      "MALARIA_EST_INCIDENCE",
+      "MENING_1",
+      "MENING_2",
+      "WHS3_62",
+      "WHS8_110"
+    ],
+    "year_range_by_indicator": {
+      "CHOLERA_0000000001": [
+        2012,
+        2016,
+        5
+      ],
+      "CHOLERA_0000000002": [
+        1970,
+        2016,
+        45
+      ],
+      "CHOLERA_0000000003": [
+        2012,
+        2016,
+        5
+      ],
+      "MALARIA_CONF_CASES": [
+        2015,
+        2024,
+        10
+      ],
+      "MALARIA_EST_CASES": [
+        2000,
+        2024,
+        25
+      ],
+      "MALARIA_EST_DEATHS": [
+        2000,
+        2024,
+        25
+      ],
+      "MALARIA_EST_INCIDENCE": [
+        2000,
+        2024,
+        25
+      ],
+      "MENING_1": [
+        2010,
+        2014,
+        5
+      ],
+      "MENING_2": [
+        2009,
+        2014,
+        6
+      ],
+      "WHS3_62": [
+        1974,
+        2025,
+        52
+      ],
+      "WHS8_110": [
+        2000,
+        2025,
+        26
+      ]
+    },
+    "hdx_vs_gho_crosscheck": {
+      "indicator_year_pairs": 113,
+      "agree_within_0.5pct": 1.0,
+      "per_indicator": {
+        "MALARIA_CONF_CASES": {
+          "pairs": 10,
+          "agree_within_0.5pct": 1.0
+        },
+        "MALARIA_EST_INCIDENCE": {
+          "pairs": 25,
+          "agree_within_0.5pct": 1.0
+        },
+        "WHS3_62": {
+          "pairs": 52,
+          "agree_within_0.5pct": 1.0
+        },
+        "WHS8_110": {
+          "pairs": 26,
+          "agree_within_0.5pct": 1.0
+        }
+      }
+    }
+  }
+}
