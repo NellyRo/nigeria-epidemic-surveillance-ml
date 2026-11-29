@@ -1,5 +1,17 @@
 # Nigeria Epidemic Surveillance: Outbreak Detection & Forecasting
 
+## At a glance
+
+| | |
+|---|---|
+| **Question** | Can statistical and machine-learning methods detect cholera outbreaks in Nigeria early without raising too many false alarms? |
+| **Data** | Weekly cholera cases in Nigeria, 2012–2017 (HDX / OCHA, 313 weeks), plus WHO Global Health Observatory annual indicators. |
+| **Methods** | Farrington-flexible quasi-Poisson baseline, Ridge and gradient-boosting forecasters with negative-binomial intervals, strict temporal split, simulated outbreaks. |
+| **Key result** | Ridge halves forecast error vs a seasonal baseline (MAE **66 vs 127** cases/week). The ML detectors caught **all 3** test outbreaks but raised 14 false alarms in a quiet year; Farrington raised none but caught 2 of 3. |
+| **Engineering** | 14 tests (no future leakage, alert thresholds, end-to-end), Docker. |
+
+![Outbreak detection trends](reports/outbreak_detection_trends.png)
+
 A reproducible, CPU-only surveillance pipeline for Nigeria built on open public-health data. It:
 
 1. **downloads** WHO Global Health Observatory (GHO) indicators for Nigeria (cholera, measles, meningitis, malaria) and Humanitarian Data Exchange (HDX) files, all SHA-256 pinned;
