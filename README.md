@@ -270,9 +270,11 @@ The container downloads and verifies the data, preprocesses it, runs the models,
 
 ## Data sources & licences
 
-* **WHO Global Health Observatory:** [ghoapi.azureedge.net](https://ghoapi.azureedge.net/api/), © WHO, open data under the [WHO terms](https://www.who.int/about/policies/publishing/data-policy).
-* **HDX, "Nigeria – Health Indicators"** (WHO data): [data.humdata.org/dataset/who-data-for-nga](https://data.humdata.org/dataset/who-data-for-nga).
-* **HDX, "Cholera Outbreaks in Central and West Africa" regional updates 2012–2017:** OCHA / regional cholera platform, e.g. [2017 update](https://data.humdata.org/dataset/cholera-outbreaks-in-central-and-west-africa-2017-regional-update).
+* **WHO Global Health Observatory:** [ghoapi.azureedge.net](https://ghoapi.azureedge.net/api/), © WHO, licensed under [CC BY-NC-SA 3.0 IGO](https://creativecommons.org/licenses/by-nc-sa/3.0/igo/) (attribution, non-commercial, share-alike); see the [WHO data policy](https://www.who.int/about/policies/publishing/data-policy).
+* **HDX, "Nigeria – Health Indicators"** (WHO data, same CC BY-NC-SA 3.0 IGO licence): [data.humdata.org/dataset/who-data-for-nga](https://data.humdata.org/dataset/who-data-for-nga).
+* **HDX, "Cholera Outbreaks in Central and West Africa" regional updates 2012–2017:** Regional Cholera Platform in West and Central Africa, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), e.g. [2017 update](https://data.humdata.org/dataset/cholera-outbreaks-in-central-and-west-africa-2017-regional-update).
+
+The raw data are not redistributed here; `src/download_data.py` fetches them from WHO and HDX at run time. Because the WHO data are non-commercial, this repository is a non-commercial research and portfolio project.
 
 > Farrington CP, Andrews NJ, Beale AD, Catchpole MA. A statistical algorithm for the early detection of outbreaks of infectious disease. *J R Stat Soc A* 1996;159:547–563.
 >
